@@ -38,6 +38,17 @@ npx playwright show-report    #view report
 
 
 
-## 🎢 The Task - Part 2 (bonus task)
+## Task - Part 2
 
 Accessibility Findings
+
+## Bug Reports
+
+A detailed list of all accessibility and functional issues has been documented separately to keep this README clean and focused.
+
+The bug reports include:
+- Steps to reproduce
+- Actual vs expected results
+- Severity and priority
+
+Full report available here: [`Accessibilty_Report.md`](./QE-UI-Technical-Task\Accessibilty_Report.md)
