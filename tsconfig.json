@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "strict" : true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+        "forceConsistentCasingInFileNames": true,
+        "outDir": "./dist"
+    },
+    "include": [
+        "tests/**/*.ts",
+        "pages/**/*.ts",
+        "config/**/*.ts",
+        "Data/**/*.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}

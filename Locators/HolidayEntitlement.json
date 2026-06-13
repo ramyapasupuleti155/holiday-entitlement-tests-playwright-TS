@@ -1,0 +1,101 @@
+{
+    "startpage":{
+        "title":["//h1[contains(.,'Calculate holiday entitlement')]"],
+        "startNowButton":[
+            "//a[@role='button' and contains(.,'Start now')]",
+            "//a[contains(@class,'govuk-button--start')]"
+        ]  
+    },
+    "irregularHours":{
+        "title":["//h1[contains(.,'Does the employee work irregular hours or for part of the year?')]"],
+        "no":[
+            "//input[@name='response' and @value='regular']",
+            "//label[normalize-space()='NO']/preceding-sibling::input"
+        ],
+        "yes":[
+            "//input[@name='response' and @value='irregular-hours-and-part-year']",
+            "//label[normalize-space()='Yes']/preceding-sibling::input"
+        ]
+     },
+    "calculationBasis":{
+        "title":["//h1[contains(.,'Is the holiday entitlement based on:')]" ],
+        "daysWorkedPerWeek":[
+            "//input[@name='response' and @value='days-worked-per-week']",
+            "//label[normalize-space()='days worked per week']/preceding-sibling::input"
+    ],
+        "hoursWorkedPerWeek":[
+            "//input[@name='response' and @value='hours-worked-per-week']",
+            "//label[normalize-space()='hours worked per week']/preceding-sibling::input"
+    ],
+    "annualisedHours":[
+            "//input[@name='response' and @value='annualised-hours']",
+            "//label[normalize-space()='annualised hours']/preceding-sibling::input"
+    ],
+    "compressedHours":[
+            "//input[@name='response' and @value='compressed-hours']",
+            "//label[normalize-space()='compressed hours']/preceding-sibling::input"
+    ],
+    "shifts":[
+            "//input[@name='response' and @value='shift-worker']",
+            "//label[normalize-space()='shifts']/preceding-sibling::input"
+    ]
+    },
+    "period":{
+        "title":["//h1[contains(.,'Do you want to work out holiday:')]"],
+        "fullYear":[
+            "//input[@name='response' and @value='full-year']",
+            "//label[normalize-space()='for a full leave year']/preceding-sibling::input"
+        ],
+        "partWayThroughYear":[
+            "//input[@name='response' and @value='starting']",
+            "//label[normalize-space()='for someone starting part way through a leave year']/preceding-sibling::input"
+        ],
+        "leavingPartWayThroughYear":[
+            "//input[@name='response' and @value='leaving']",
+            "//label[normalize-space()='for someone leaving part way through a leave year']/preceding-sibling::input"
+        ],
+        "startingAndLeavingPartWayThroughYear":[
+            "//input[@name='response' and @value='starting-and-leaving']",
+            "//label[normalize-space()='for someone starting and leaving part way through a leave year']/preceding-sibling::input"
+        ]
+    },
+    "daysInput":{
+        "title":["//label[contains(.,'Number of days worked per week?')]"],
+        "daysWorkedField":[
+            "//input[@id='response' and @name='response']",
+            "//input[contains(@class,'govuk-input')]"
+        ]
+    },
+    "result":{
+        "title":["//h1[contains(.,'Information based on your answers')]"],
+        "summary":["//div[@class='summary']//p[contains(.,'holiday')]",
+                    "//p[contains(.,'statutory holiday entitlement')]"
+        ]
+    },
+    "common":{
+        "ContinueButton":[
+            "//button[normalize-space()='Continue']",
+            "//button[contains(@class,'govuk-button') and @type='submit']"
+        ],
+        "radioByValue":
+            "//input[@name='response' and @value='{value}']"
+    },
+    "dateInput":{
+        "title":["//h1[contains(.,'What was the employment end date?')]"],
+        "day":[
+            "//input[@name='response[day]'",
+            "//input[@id='response-0']"
+        ],
+        "month":[
+            "//input[@name='response[month]'",
+            "//input[@id='response-1']"
+        ],
+        "year":[
+            "//input[@name='response[year]'",
+            "//input[@id='response-2']"
+        ]
+    },
+    "error":{
+        "errorSummary":"//p[contains(.,'There are only 7 days in a week. Please check and enter a correct value.')]"
+    }  
+}
